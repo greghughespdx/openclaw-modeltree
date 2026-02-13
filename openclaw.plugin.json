@@ -1,0 +1,11 @@
+{
+  "id": "modeltree",
+  "name": "Model Tree",
+  "version": "1.0.0",
+  "description": "Shows all models in a tree format with aliases",
+  "configSchema": {
+    "type": "object",
+    "additionalProperties": false,
+    "properties": {}
+  }
+}
